@@ -1,0 +1,30 @@
+[package]
+name = "scrub"
+version = "0.13.0"
+edition = "2024"
+
+[dependencies]
+# Разбор аргументов командной строки (--apply, --rules, --report)
+clap = { version = "4", features = ["derive"] }
+# Чтение/запись JSON (rules.json и report.json)
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+# Удобный обход папок и подпапок
+walkdir = "2"
+# Чтение реестра Windows (понадобится на шаге с apps.rs и leftovers.rs)
+winreg = "0.55"
+# Безопасное удаление файлов в Корзину Windows
+trash = "5"
+# Простой нативный GUI (окно с вкладками)
+eframe = "0.31"
+# Доступ к HWND окна для нативного эффекта Liquid Glass (DWM)
+raw-window-handle = "0.6"
+
+# Оптимизация релизной сборки: меньше размер .exe и быстрее запуск
+# (LTO, один codegen-юнит, оптимизация по размеру, strip символов).
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"

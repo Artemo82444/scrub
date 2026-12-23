@@ -1,0 +1,2654 @@
+{
+    "rules":  [
+                  {
+                      "id":  "sys_user_temp_files",
+                      "name":  "User Temp Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Temp"
+                                ],
+                      "description":  "Temporary files created by applications and the current user session; recent descendants are protected through cleanup"
+                  },
+                  {
+                      "id":  "sys_system_account_temp_files",
+                      "name":  "SYSTEM Account Temp Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/SystemTemp"
+                                ],
+                      "description":  "Temporary files from processes running as SYSTEM on current Windows 11 builds; recent descendants are protected through cleanup"
+                  },
+                  {
+                      "id":  "sys_system_temp_files",
+                      "name":  "System Temp Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Temp"
+                                ],
+                      "description":  "Temporary files created by Windows services and system processes"
+                  },
+                  {
+                      "id":  "sys_prefetch_data",
+                      "name":  "Prefetch Data",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Prefetch"
+                                ],
+                      "description":  "Application launch prefetch files used to speed up program startup"
+                  },
+                  {
+                      "id":  "sys_windows_logs",
+                      "name":  "Windows Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Logs"
+                                ],
+                      "description":  "Windows system and component log files including CBS and DISM logs"
+                  },
+                  {
+                      "id":  "sys_setup_logs",
+                      "name":  "Setup Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Panther"
+                                ],
+                      "description":  "Log files from Windows installation and upgrade processes"
+                  },
+                  {
+                      "id":  "sys_thumbnail_icon_cache",
+                      "name":  "Thumbnail \u0026 Icon Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Windows/Explorer"
+                                ],
+                      "description":  "Cached thumbnails and icons for File Explorer; rebuilt automatically on demand"
+                  },
+                  {
+                      "id":  "sys_font_cache",
+                      "name":  "Font Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalService/AppData/Local/FontCache"
+                                ],
+                      "description":  "Cached font rendering data; rebuilt automatically by the Font Cache Service"
+                  },
+                  {
+                      "id":  "sys_directx_shader_cache",
+                      "name":  "DirectX Shader Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/D3DSCache"
+                                ],
+                      "description":  "Compiled DirectX shader cache used to reduce game and app load times"
+                  },
+                  {
+                      "id":  "sys_internet_cache",
+                      "name":  "Internet Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Windows/INetCache"
+                                ],
+                      "description":  "Cached web content from Internet Explorer and Windows system components"
+                  },
+                  {
+                      "id":  "sys_windows_update_cache",
+                      "name":  "Windows Update Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/SoftwareDistribution/Download"
+                                ],
+                      "description":  "Downloaded Windows Update packages (may include pending updates that will need to re-download)"
+                  },
+                  {
+                      "id":  "sys_error_reports",
+                      "name":  "Error Reports",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Windows/WER"
+                                ],
+                      "description":  "Windows Error Reporting crash and problem reports for the current user"
+                  },
+                  {
+                      "id":  "sys_system_error_reports",
+                      "name":  "System Error Reports",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows/WER"
+                                ],
+                      "description":  "System-wide Windows Error Reporting crash and problem reports"
+                  },
+                  {
+                      "id":  "sys_crash_dumps",
+                      "name":  "Crash Dumps",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/CrashDumps"
+                                ],
+                      "description":  "User-mode application crash dump files"
+                  },
+                  {
+                      "id":  "sys_minidump_files",
+                      "name":  "Minidump Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Minidump"
+                                ],
+                      "description":  "Kernel minidump files created during blue screen crashes"
+                  },
+                  {
+                      "id":  "sys_defender_scan_history",
+                      "name":  "Defender Scan History",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows Defender/Scans/History"
+                                ],
+                      "description":  "Historical scan results and detection records from Windows Defender"
+                  },
+                  {
+                      "id":  "sys_net_usage_logs",
+                      "name":  ".NET Usage Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/CLR_v4.0/UsageLogs"
+                                ],
+                      "description":  "Usage telemetry logs generated by the .NET Framework runtime (64-bit)"
+                  },
+                  {
+                      "id":  "sys_net_usage_logs_32_bit",
+                      "name":  ".NET Usage Logs (32-bit)",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/CLR_v4.0_32/UsageLogs"
+                                ],
+                      "description":  "Usage telemetry logs generated by the .NET Framework runtime (32-bit)"
+                  },
+                  {
+                      "id":  "sys_rdp_bitmap_cache",
+                      "name":  "RDP Bitmap Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Terminal Server Client/Cache"
+                                ],
+                      "description":  "Cached bitmap tiles from Remote Desktop sessions"
+                  },
+                  {
+                      "id":  "sys_windows_debug_logs",
+                      "name":  "Windows Debug Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/debug"
+                                ],
+                      "description":  "Debug log files generated by Windows services such as Netlogon and WIA"
+                  },
+                  {
+                      "id":  "sys_network_service_temp",
+                      "name":  "Network Service Temp",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/NetworkService/AppData/Local/Temp"
+                                ],
+                      "description":  "Temporary files created by the Network Service system account"
+                  },
+                  {
+                      "id":  "sys_windows_caches",
+                      "name":  "Windows Caches",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Windows/Caches"
+                                ],
+                      "description":  "General-purpose caches used by Windows shell components"
+                  },
+                  {
+                      "id":  "sys_defender_support_logs",
+                      "name":  "Defender Support Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows Defender/Support"
+                                ],
+                      "description":  "Windows Defender diagnostic and support log files used for troubleshooting"
+                  },
+                  {
+                      "id":  "sys_defender_metastore",
+                      "name":  "Defender MetaStore",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows Defender/Scans/MetaStore"
+                                ],
+                      "description":  "Windows Defender scan metadata and detection signature cache"
+                  },
+                  {
+                      "id":  "sys_local_service_temp",
+                      "name":  "Local Service Temp",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalService/AppData/Local/Temp"
+                                ],
+                      "description":  "Temporary files created by the Local Service system account"
+                  },
+                  {
+                      "id":  "sys_system_tracing_logs",
+                      "name":  "System Tracing Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/tracing"
+                                ],
+                      "description":  "Network and system component diagnostic tracing log files"
+                  },
+                  {
+                      "id":  "sys_windows_update_db_logs",
+                      "name":  "Windows Update DB Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/SoftwareDistribution/DataStore/Logs"
+                                ],
+                      "description":  "Transaction log files for the Windows Update database"
+                  },
+                  {
+                      "id":  "sys_reliability_monitor_data",
+                      "name":  "Reliability Monitor Data",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/RAC/PublishedData"
+                                ],
+                      "description":  "Reliability Analysis Component data collected for Reliability Monitor reports"
+                  },
+                  {
+                      "id":  "sys_windows_search_logs",
+                      "name":  "Windows Search Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Search/Data/Applications/Windows/GatherLogs"
+                                ],
+                      "description":  "Gather log files from the Windows Search indexing service"
+                  },
+                  {
+                      "id":  "sys_diagnostic_etl_logs",
+                      "name":  "Diagnostic ETL Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Diagnosis/ETLLogs"
+                                ],
+                      "description":  "Event Trace Log files from Windows diagnostic data collection"
+                  },
+                  {
+                      "id":  "sys_power_efficiency_reports",
+                      "name":  "Power Efficiency Reports",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows/Power Efficiency Diagnostics"
+                                ],
+                      "description":  "Energy efficiency diagnostic reports generated by powercfg"
+                  },
+                  {
+                      "id":  "sys_kernel_live_dump_files",
+                      "name":  "Kernel Live Dump Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/LiveKernelReports"
+                                ],
+                      "description":  "Kernel live dump files created during abnormal system operations without crashing"
+                  },
+                  {
+                      "id":  "sys_local_system_temp",
+                      "name":  "Local System Temp",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalSystem/AppData/Local/Temp"
+                                ],
+                      "description":  "Temporary files created by the Local System service account"
+                  },
+                  {
+                      "id":  "sys_defender_nis_logs",
+                      "name":  "Defender NIS Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows Defender/Network Inspection System/Support"
+                                ],
+                      "description":  "Windows Defender Network Inspection Service diagnostic and support logs"
+                  },
+                  {
+                      "id":  "sys_defender_trace_files",
+                      "name":  "Defender Trace Files",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows Defender/Scans/RtSigs"
+                                ],
+                      "description":  "Windows Defender real-time signature trace preprocessor files"
+                  },
+                  {
+                      "id":  "sys_firewall_logs",
+                      "name":  "Firewall Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/System32/LogFiles/Firewall"
+                                ],
+                      "description":  "Windows Firewall activity log files recording allowed and blocked connections"
+                  },
+                  {
+                      "id":  "sys_winsat_results",
+                      "name":  "WinSAT Results",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/Performance/WinSAT/DataStore"
+                                ],
+                      "description":  "Windows System Assessment Tool benchmark results and performance data"
+                  },
+                  {
+                      "id":  "sys_app_compatibility_cache",
+                      "name":  "App Compatibility Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/AppCompat/Programs"
+                                ],
+                      "description":  "Application compatibility analysis data and program inventory cache"
+                  },
+                  {
+                      "id":  "sys_update_ux_logs",
+                      "name":  "Update UX Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/Windows/RUXIM"
+                                ],
+                      "description":  "Reusable UX Interaction Manager logs from Windows Update notifications"
+                  },
+                  {
+                      "id":  "sys_local_service_certificate_cache",
+                      "name":  "Local Service Certificate Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalService/AppData/LocalLow/Microsoft/CryptnetUrlCache"
+                                ],
+                      "description":  "Cached certificate revocation lists and OCSP responses for the Local Service account"
+                  },
+                  {
+                      "id":  "sys_network_service_certificate_cache",
+                      "name":  "Network Service Certificate Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/NetworkService/AppData/LocalLow/Microsoft/CryptnetUrlCache"
+                                ],
+                      "description":  "Cached certificate revocation lists and OCSP responses for the Network Service account"
+                  },
+                  {
+                      "id":  "sys_system_certificate_cache",
+                      "name":  "System Certificate Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/System32/config/systemprofile/AppData/LocalLow/Microsoft/CryptnetUrlCache"
+                                ],
+                      "description":  "Cached certificate revocation lists and OCSP responses for the Local System account"
+                  },
+                  {
+                      "id":  "sys_qwave_cache",
+                      "name":  "qWAVE Cache",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalService/AppData/Local/Microsoft/Windows/qWave"
+                                ],
+                      "description":  "Quality Windows Audio/Video Experience cached multimedia quality data"
+                  },
+                  {
+                      "id":  "sys_peer_networking_traces",
+                      "name":  "Peer Networking Traces",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/ServiceProfiles/LocalService/AppData/Local/PeerNetworking"
+                                ],
+                      "description":  "Peer-to-peer networking group data and connection traces"
+                  },
+                  {
+                      "id":  "sys_wmi_trace_logs",
+                      "name":  "WMI Trace Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/System32/LogFiles/WMI"
+                                ],
+                      "description":  "Windows Management Instrumentation event trace log files"
+                  },
+                  {
+                      "id":  "sys_http_error_logs",
+                      "name":  "HTTP Error Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/System32/LogFiles/HTTPERR"
+                                ],
+                      "description":  "HTTP.sys error log files from the Windows HTTP service"
+                  },
+                  {
+                      "id":  "sys_elevated_diagnostics",
+                      "name":  "Elevated Diagnostics",
+                      "category":  "system",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/ElevatedDiagnostics"
+                                ],
+                      "description":  "Results from elevated system diagnostic troubleshooters"
+                  },
+                  {
+                      "id":  "sys_setup_cleanup_logs",
+                      "name":  "Setup Cleanup Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${WINDIR}/System32/LogFiles/setupcln"
+                                ],
+                      "description":  "Log files from Windows setup cleanup operations"
+                  },
+                  {
+                      "id":  "sys_update_orchestrator_logs",
+                      "name":  "Update Orchestrator Logs",
+                      "category":  "system",
+                      "paths":  [
+                                    "${PROGRAMDATA}/USOShared/Logs"
+                                ],
+                      "description":  "Windows Update Orchestrator diagnostic logs; active and recent descendants remain protected through cleanup"
+                  },
+                  {
+                      "id":  "app_discord",
+                      "name":  "Discord",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/discord/Cache/Cache_Data",
+                                    "${APPDATA}/discord/Code Cache",
+                                    "${APPDATA}/discord/GPUCache",
+                                    "${APPDATA}/discord/logs"
+                                ],
+                      "description":  "Discord Electron app cache, compiled code cache, GPU cache, and logs"
+                  },
+                  {
+                      "id":  "app_teams",
+                      "name":  "Microsoft Teams",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Microsoft/Teams/Cache"
+                                ],
+                      "description":  "Microsoft Teams cached web content"
+                  },
+                  {
+                      "id":  "app_slack",
+                      "name":  "Slack",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Slack/Cache/Cache_Data",
+                                    "${APPDATA}/Slack/Code Cache",
+                                    "${APPDATA}/Slack/GPUCache",
+                                    "${APPDATA}/Slack/logs"
+                                ],
+                      "description":  "Slack Electron app cache, compiled code cache, GPU cache, and logs"
+                  },
+                  {
+                      "id":  "app_zoom",
+                      "name":  "Zoom",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Zoom/data/Cache",
+                                    "${APPDATA}/Zoom/data/GPUCache",
+                                    "${APPDATA}/Zoom/data/logs",
+                                    "${APPDATA}/Zoom/logs"
+                                ],
+                      "description":  "Zoom cached data, GPU cache, and log files"
+                  },
+                  {
+                      "id":  "app_telegram",
+                      "name":  "Telegram",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Telegram Desktop/tdata/user_data",
+                                    "${APPDATA}/Telegram Desktop/tdata/emoji"
+                                ],
+                      "description":  "Telegram cached user data and emoji assets"
+                  },
+                  {
+                      "id":  "app_vscode",
+                      "name":  "VS Code",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Code/Cache/Cache_Data",
+                                    "${APPDATA}/Code/Code Cache",
+                                    "${APPDATA}/Code/GPUCache",
+                                    "${APPDATA}/Code/CachedData",
+                                    "${APPDATA}/Code/CachedExtensions",
+                                    "${APPDATA}/Code/CachedExtensionVSIXs",
+                                    "${APPDATA}/Code/logs"
+                                ],
+                      "description":  "VS Code web, compiled code, GPU, extension, and log caches"
+                  },
+                  {
+                      "id":  "app_jetbrains",
+                      "name":  "JetBrains IDEs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/JetBrains"
+                                ],
+                      "description":  "JetBrains IDE caches (IntelliJ, PyCharm, WebStorm, etc.); rebuilt on restart"
+                  },
+                  {
+                      "id":  "app_spotify",
+                      "name":  "Spotify",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Spotify/Storage",
+                                    "${LOCALAPPDATA}/Spotify/Data"
+                                ],
+                      "description":  "Spotify offline storage and cached streaming data"
+                  },
+                  {
+                      "id":  "app_obs",
+                      "name":  "OBS Studio",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/obs-studio/logs",
+                                    "${APPDATA}/obs-studio/profiler_data"
+                                ],
+                      "description":  "OBS Studio log files and performance profiler data"
+                  },
+                  {
+                      "id":  "app_adobe",
+                      "name":  "Adobe Creative Cloud",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Adobe/AcroCef/Cache",
+                                    "${APPDATA}/Adobe/Common/Media Cache Files",
+                                    "${APPDATA}/Adobe/Common/Media Cache"
+                                ],
+                      "description":  "Adobe Acrobat CEF cache and shared media cache used by Premiere, After Effects, etc."
+                  },
+                  {
+                      "id":  "app_npm",
+                      "name":  "npm Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/npm-cache",
+                                    "${APPDATA}/npm-cache"
+                                ],
+                      "description":  "npm downloaded package tarballs and metadata cache; includes current and legacy Windows locations"
+                  },
+                  {
+                      "id":  "app_yarn",
+                      "name":  "Yarn Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Yarn/Cache"
+                                ],
+                      "description":  "Yarn downloaded package cache (yarn cache clean clears this)"
+                  },
+                  {
+                      "id":  "app_bun",
+                      "name":  "Bun Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.bun/install/cache"
+                                ],
+                      "description":  "Bun downloaded package cache"
+                  },
+                  {
+                      "id":  "app_pip",
+                      "name":  "pip Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/pip/Cache"
+                                ],
+                      "description":  "pip downloaded wheel and source distribution cache"
+                  },
+                  {
+                      "id":  "app_pipenv",
+                      "name":  "Pipenv Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/pipenv/pipenv/Cache"
+                                ],
+                      "description":  "Pipenv downloaded package and lock resolution cache; re-downloaded when needed"
+                  },
+                  {
+                      "id":  "app_nuget",
+                      "name":  "NuGet Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/NuGet/v3-cache",
+                                    "${LOCALAPPDATA}/NuGet/plugins-cache"
+                                ],
+                      "description":  "NuGet HTTP response cache and plugins cache for .NET package management"
+                  },
+                  {
+                      "id":  "app_sccache",
+                      "name":  "sccache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Mozilla/sccache/cache"
+                                ],
+                      "description":  "Shared compiler cache for Rust and C/C++ (can grow to several GB; builds just take longer on next compile)"
+                  },
+                  {
+                      "id":  "app_cargo",
+                      "name":  "Cargo/Rust Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.cargo/registry/cache",
+                                    "${HOME}/.cargo/registry/src",
+                                    "${HOME}/.cargo/git/checkouts"
+                                ],
+                      "description":  "Cargo downloaded crate archives, extracted source files, and git dependency checkouts (re-created from the git database on demand)"
+                  },
+                  {
+                      "id":  "app_go",
+                      "name":  "Go Module Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/go/pkg/mod/cache"
+                                ],
+                      "description":  "Go module download cache (go clean -modcache clears this)"
+                  },
+                  {
+                      "id":  "app_gradle",
+                      "name":  "Gradle Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.gradle/caches",
+                                    "${HOME}/.gradle/daemon"
+                                ],
+                      "description":  "Gradle build caches and daemon log files"
+                  },
+                  {
+                      "id":  "app_modern_mtr",
+                      "name":  "Modern MTR",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Modern MTR/Cache/Cache_Data",
+                                    "${APPDATA}/Modern MTR/Code Cache",
+                                    "${APPDATA}/Modern MTR/GPUCache"
+                                ],
+                      "description":  "Modern MTR web, compiled code, and GPU caches"
+                  },
+                  {
+                      "id":  "app_composer",
+                      "name":  "Composer Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Composer/cache"
+                                ],
+                      "description":  "Composer downloaded PHP package cache"
+                  },
+                  {
+                      "id":  "app_docker",
+                      "name":  "Docker Desktop",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Docker Desktop/cache",
+                                    "${APPDATA}/Docker Desktop/Code Cache",
+                                    "${APPDATA}/Docker Desktop/GPUCache",
+                                    "${LOCALAPPDATA}/Docker/log/host",
+                                    "${LOCALAPPDATA}/Docker/log/vm"
+                                ],
+                      "description":  "Docker Desktop Electron caches and settled host/VM logs; files modified in the last day are preserved"
+                  },
+                  {
+                      "id":  "app_cursor",
+                      "name":  "Cursor IDE",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Cursor/Cache/Cache_Data",
+                                    "${APPDATA}/Cursor/Code Cache",
+                                    "${APPDATA}/Cursor/GPUCache",
+                                    "${APPDATA}/Cursor/CachedData",
+                                    "${APPDATA}/Cursor/CachedExtensions",
+                                    "${APPDATA}/Cursor/logs"
+                                ],
+                      "description":  "Cursor IDE cached data, extensions, compiled code, GPU cache, and settled logs; preserves projects, history, sessions, and settings"
+                  },
+                  {
+                      "id":  "app_signal",
+                      "name":  "Signal Desktop",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Signal/Cache/Cache_Data",
+                                    "${APPDATA}/Signal/GPUCache"
+                                ],
+                      "description":  "Signal Desktop Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_postman",
+                      "name":  "Postman",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Postman/Cache/Cache_Data",
+                                    "${APPDATA}/Postman/GPUCache"
+                                ],
+                      "description":  "Postman Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_figma",
+                      "name":  "Figma",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Figma/Cache/Cache_Data",
+                                    "${APPDATA}/Figma/GPUCache"
+                                ],
+                      "description":  "Figma Desktop Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_github_desktop",
+                      "name":  "GitHub Desktop",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/GitHub Desktop/Cache/Cache_Data",
+                                    "${APPDATA}/GitHub Desktop/GPUCache"
+                                ],
+                      "description":  "GitHub Desktop Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_vlc",
+                      "name":  "VLC",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/vlc/art_cache"
+                                ],
+                      "description":  "VLC cached album art and media thumbnails"
+                  },
+                  {
+                      "id":  "app_thunderbird",
+                      "name":  "Thunderbird",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Thunderbird/Profiles"
+                                ],
+                      "description":  "Thunderbird per-profile web content cache"
+                  },
+                  {
+                      "id":  "app_gimp",
+                      "name":  "GIMP",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/GIMP"
+                                ],
+                      "description":  "GIMP temporary swap and working files"
+                  },
+                  {
+                      "id":  "app_blender",
+                      "name":  "Blender",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Blender Foundation/Blender"
+                                ],
+                      "description":  "Blender thumbnail and script cache per version"
+                  },
+                  {
+                      "id":  "app_libreoffice",
+                      "name":  "LibreOffice",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/LibreOffice"
+                                ],
+                      "description":  "LibreOffice cached data including extension thumbnails"
+                  },
+                  {
+                      "id":  "app_teamviewer",
+                      "name":  "TeamViewer",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/TeamViewer/Logs"
+                                ],
+                      "description":  "TeamViewer session log files"
+                  },
+                  {
+                      "id":  "app_google_earth",
+                      "name":  "Google Earth",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/GoogleEarth/Cache"
+                                ],
+                      "description":  "Google Earth cached satellite imagery tiles"
+                  },
+                  {
+                      "id":  "app_inkscape",
+                      "name":  "Inkscape",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/inkscape/cache"
+                                ],
+                      "description":  "Inkscape font and rendering cache"
+                  },
+                  {
+                      "id":  "app_krita",
+                      "name":  "Krita",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/krita/cache"
+                                ],
+                      "description":  "Krita resource and rendering cache"
+                  },
+                  {
+                      "id":  "app_filezilla",
+                      "name":  "FileZilla",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/FileZilla/cache"
+                                ],
+                      "description":  "FileZilla directory listing cache"
+                  },
+                  {
+                      "id":  "app_fontconfig",
+                      "name":  "fontconfig",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/fontconfig/cache"
+                                ],
+                      "description":  "fontconfig\u0027s generated font discovery cache; rebuilt automatically"
+                  },
+                  {
+                      "id":  "app_pidgin",
+                      "name":  "Pidgin",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/.purple/icons"
+                                ],
+                      "description":  "Pidgin cached buddy icons"
+                  },
+                  {
+                      "id":  "app_transmission",
+                      "name":  "Transmission",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Transmission/cache"
+                                ],
+                      "description":  "Transmission BitTorrent client cache"
+                  },
+                  {
+                      "id":  "app_android_studio",
+                      "name":  "Android Studio",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/AndroidStudio*/caches",
+                                    "${LOCALAPPDATA}/Google/AndroidStudio*/index",
+                                    "${LOCALAPPDATA}/Google/AndroidStudio*/log",
+                                    "${LOCALAPPDATA}/Google/AndroidStudio*/tmp"
+                                ],
+                      "description":  "Android Studio build caches, indexes, logs and temporary files; rebuilt on next project open. Chrome and other Google products are not touched"
+                  },
+                  {
+                      "id":  "app_unity",
+                      "name":  "Unity Editor",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Unity/cache"
+                                ],
+                      "description":  "Unity global shader and GI cache (regenerated when projects are opened)"
+                  },
+                  {
+                      "id":  "app_visual_studio",
+                      "name":  "Visual Studio",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/VisualStudio"
+                                ],
+                      "description":  "Visual Studio MEF component model cache (regenerated on restart)"
+                  },
+                  {
+                      "id":  "app_notion",
+                      "name":  "Notion",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Notion/Cache/Cache_Data",
+                                    "${APPDATA}/Notion/Code Cache",
+                                    "${APPDATA}/Notion/GPUCache",
+                                    "${APPDATA}/Notion/logs",
+                                    "${APPDATA}/Notion/Partitions/notion/Cache/Cache_Data",
+                                    "${APPDATA}/Notion/Partitions/notion/Code Cache",
+                                    "${APPDATA}/Notion/Partitions/notion/GPUCache",
+                                    "${APPDATA}/Notion/Partitions/notion/DawnCache",
+                                    "${APPDATA}/Notion/Partitions/notion/DawnGraphiteCache",
+                                    "${APPDATA}/Notion/Partitions/notion/DawnWebGPUCache",
+                                    "${APPDATA}/Notion/Partitions/notion/Shared Dictionary/cache"
+                                ],
+                      "description":  "Notion top-level and partitioned web, compiled code, GPU, shader, dictionary, and log caches; preserves sessions and offline data"
+                  },
+                  {
+                      "id":  "app_obsidian",
+                      "name":  "Obsidian",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/obsidian/Cache/Cache_Data",
+                                    "${APPDATA}/obsidian/Code Cache",
+                                    "${APPDATA}/obsidian/GPUCache"
+                                ],
+                      "description":  "Obsidian Electron app cache, compiled code cache, and GPU cache"
+                  },
+                  {
+                      "id":  "app_whatsapp",
+                      "name":  "WhatsApp Desktop",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/WhatsApp/Cache/Cache_Data",
+                                    "${APPDATA}/WhatsApp/Code Cache",
+                                    "${APPDATA}/WhatsApp/GPUCache"
+                                ],
+                      "description":  "WhatsApp Desktop Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_bitwarden",
+                      "name":  "Bitwarden",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Bitwarden/Cache/Cache_Data",
+                                    "${APPDATA}/Bitwarden/Code Cache",
+                                    "${APPDATA}/Bitwarden/GPUCache"
+                                ],
+                      "description":  "Bitwarden Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_1password",
+                      "name":  "1Password",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/1Password/Cache/Cache_Data",
+                                    "${APPDATA}/1Password/Code Cache",
+                                    "${APPDATA}/1Password/GPUCache"
+                                ],
+                      "description":  "1Password Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_ruby_gems",
+                      "name":  "Ruby Gem Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.gem"
+                                ],
+                      "description":  "Downloaded .gem file cache (reinstall regenerates as needed)"
+                  },
+                  {
+                      "id":  "app_deno",
+                      "name":  "Deno Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/deno/gen"
+                                ],
+                      "description":  "Generated Deno compiler output older than one week"
+                  },
+                  {
+                      "id":  "app_claude",
+                      "name":  "Claude Desktop Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Claude/Cache/Cache_Data",
+                                    "${APPDATA}/Claude/Code Cache",
+                                    "${APPDATA}/Claude/GPUCache",
+                                    "${APPDATA}/Claude/DawnGraphiteCache",
+                                    "${APPDATA}/Claude/DawnWebGPUCache",
+                                    "${APPDATA}/Claude/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/Shared Dictionary/cache"
+                                ],
+                      "description":  "Claude Desktop web, compiled code, GPU, shader, and dictionary caches; preserves account state, conversations, local storage, sessions, projects, and VM bundles"
+                  },
+                  {
+                      "id":  "app_claude_partitions",
+                      "name":  "Claude Desktop Partition Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Claude/Partitions",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/Partitions"
+                                ],
+                      "description":  "Claude preview-partition caches only; preserves sessions, IndexedDB, local storage, service-worker data, and offline content"
+                  },
+                  {
+                      "id":  "app_claude_code_cache",
+                      "name":  "Claude Code Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.claude/cache"
+                                ],
+                      "description":  "Claude Code download cache; preserves projects, checkpoints, conversation history, configuration, plugins, backups, and shell snapshots"
+                  },
+                  {
+                      "id":  "app_claude_logs",
+                      "name":  "Claude Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Claude/logs",
+                                    "${LOCALAPPDATA}/Claude/Logs",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Local/Claude/Logs",
+                                    "${HOME}/.claude/debug",
+                                    "${HOME}/.claude/logs"
+                                ],
+                      "description":  "Claude Desktop and Claude Code diagnostic logs older than one week; conversations, projects, file history, and session data are never scanned"
+                  },
+                  {
+                      "id":  "app_claude_crash_reports",
+                      "name":  "Claude Crash Reports",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Claude/Crashpad/reports",
+                                    "${LOCALAPPDATA}/Packages/Claude_pzs8sxrjxfjjc/LocalCache/Roaming/Claude/Crashpad/reports"
+                                ],
+                      "description":  "Claude crash reports older than one week; crash settings and pending application state are preserved"
+                  },
+                  {
+                      "id":  "app_chatgpt_desktop_cache",
+                      "name":  "ChatGPT Desktop Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/Shared Dictionary/cache"
+                                ],
+                      "description":  "ChatGPT Desktop web, compiled code, GPU, shader, and dictionary caches; preserves login state, conversations, IndexedDB, local storage, and sessions"
+                  },
+                  {
+                      "id":  "app_chatgpt_desktop_partitions",
+                      "name":  "ChatGPT Desktop Partition Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/Partitions"
+                                ],
+                      "description":  "ChatGPT Desktop partition caches only; preserves conversations, sessions, storage, and offline content"
+                  },
+                  {
+                      "id":  "app_chatgpt_desktop_logs",
+                      "name":  "ChatGPT Desktop Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Local/ChatGPT/Logs"
+                                ],
+                      "description":  "ChatGPT Desktop diagnostic logs older than one week; conversations and account state are never scanned"
+                  },
+                  {
+                      "id":  "app_chatgpt_desktop_crash_reports",
+                      "name":  "ChatGPT Desktop Crash Reports",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0/LocalCache/Roaming/ChatGPT/Crashpad/reports"
+                                ],
+                      "description":  "ChatGPT Desktop crash reports older than one week"
+                  },
+                  {
+                      "id":  "app_codex_cache",
+                      "name":  "Codex Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.codex/cache"
+                                ],
+                      "description":  "Codex app and connector metadata caches; preserves sessions, archives, memories, attachments, generated images, credentials, configuration, plugins, and installed runtimes"
+                  },
+                  {
+                      "id":  "app_codex_temp",
+                      "name":  "Codex Temporary Files",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.codex/tmp"
+                                ],
+                      "description":  "Settled Codex command temporary files; preserves the plugin staging and backup area under .codex/.tmp"
+                  },
+                  {
+                      "id":  "app_codex_desktop_cache",
+                      "name":  "Codex Desktop Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Codex/Cache/Cache_Data",
+                                    "${APPDATA}/Codex/Code Cache",
+                                    "${APPDATA}/Codex/GPUCache",
+                                    "${APPDATA}/Codex/DawnGraphiteCache",
+                                    "${APPDATA}/Codex/DawnWebGPUCache",
+                                    "${APPDATA}/Codex/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/codex-browser-app/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/component_crx_cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/GrShaderCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/ShaderCache",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/GPUPersistentCache/DawnGraphiteCache"
+                                ],
+                      "description":  "Codex Desktop web, compiled code, GPU, shader, component, extension-package, and dictionary caches; preserves conversations, browser profiles, logins, local storage, sessions, plugins, and runtimes"
+                  },
+                  {
+                      "id":  "app_codex_desktop_partitions",
+                      "name":  "Codex Desktop Partition Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Default/Partitions"
+                                ],
+                      "description":  "Codex controlled-browser partition caches only; preserves browser extensions, history, downloads, logins, sessions, local storage, service-worker data, and offline content"
+                  },
+                  {
+                      "id":  "app_codex_desktop_logs",
+                      "name":  "Codex Desktop Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Codex/logs",
+                                    "${LOCALAPPDATA}/Codex/Logs",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Local/Codex/Logs"
+                                ],
+                      "description":  "Codex Desktop diagnostic logs older than one week; the task, state, memory, and activity databases under .codex are never scanned"
+                  },
+                  {
+                      "id":  "app_codex_desktop_crash_reports",
+                      "name":  "Codex Desktop Crash Reports",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Codex/Crashpad/reports",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/Crashpad/reports",
+                                    "${LOCALAPPDATA}/Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Roaming/Codex/web/Codex/Crashpad/reports"
+                                ],
+                      "description":  "Codex Desktop crash reports older than one week"
+                  },
+                  {
+                      "id":  "app_github_copilot_logs",
+                      "name":  "GitHub Copilot Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.copilot/logs"
+                                ],
+                      "description":  "GitHub Copilot diagnostic logs older than one week; chat sessions, edit sessions, credentials, and IDE data are preserved"
+                  },
+                  {
+                      "id":  "app_sublime_text",
+                      "name":  "Sublime Text",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Sublime Text/Cache"
+                                ],
+                      "description":  "Sublime Text index and asset cache"
+                  },
+                  {
+                      "id":  "app_termius",
+                      "name":  "Termius",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Termius/Cache/Cache_Data",
+                                    "${APPDATA}/Termius/Code Cache",
+                                    "${APPDATA}/Termius/GPUCache"
+                                ],
+                      "description":  "Termius Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_ledger_live",
+                      "name":  "Ledger Live",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Ledger Live/Cache/Cache_Data",
+                                    "${APPDATA}/Ledger Live/Code Cache",
+                                    "${APPDATA}/Ledger Live/GPUCache"
+                                ],
+                      "description":  "Ledger Live Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_node_gyp",
+                      "name":  "node-gyp Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/node-gyp/Cache"
+                                ],
+                      "description":  "Node.js native addon build header cache (re-downloaded on demand)"
+                  },
+                  {
+                      "id":  "app_electron_builder",
+                      "name":  "electron-builder Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/electron-builder/Cache"
+                                ],
+                      "description":  "Electron builder download cache (re-downloaded on demand)"
+                  },
+                  {
+                      "id":  "app_electron",
+                      "name":  "Electron Runtime Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/electron/Cache"
+                                ],
+                      "description":  "Downloaded Electron runtime archives and extracted distributions; re-downloaded on demand"
+                  },
+                  {
+                      "id":  "app_ffmpeg_static",
+                      "name":  "ffmpeg-static Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/ffmpeg-static-nodejs/Cache"
+                                ],
+                      "description":  "Downloaded ffmpeg-static binaries and response metadata; re-downloaded on demand"
+                  },
+                  {
+                      "id":  "app_curseforge",
+                      "name":  "CurseForge",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/CurseForge/Cache/Cache_Data",
+                                    "${APPDATA}/CurseForge/Code Cache",
+                                    "${APPDATA}/CurseForge/GPUCache",
+                                    "${APPDATA}/CurseForge/logs"
+                                ],
+                      "description":  "CurseForge mod manager Electron app cache, GPU cache, and log files"
+                  },
+                  {
+                      "id":  "app_logitech_ghub",
+                      "name":  "Logitech G HUB",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/G HUB/Cache/Cache_Data",
+                                    "${APPDATA}/G HUB/Code Cache",
+                                    "${APPDATA}/G HUB/GPUCache",
+                                    "${PROGRAMDATA}/LGHUB/cache"
+                                ],
+                      "description":  "Logitech G HUB Electron caches and downloaded content-addressed packages; files used in the last week are preserved"
+                  },
+                  {
+                      "id":  "app_kodi",
+                      "name":  "Kodi",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Kodi/cache",
+                                    "${APPDATA}/Kodi/userdata/Thumbnails"
+                                ],
+                      "description":  "Kodi media center cache and thumbnail images (can be several GB; rebuilt on demand)"
+                  },
+                  {
+                      "id":  "app_qbittorrent",
+                      "name":  "qBittorrent",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/qBittorrent/logs"
+                                ],
+                      "description":  "qBittorrent log files"
+                  },
+                  {
+                      "id":  "app_handbrake",
+                      "name":  "HandBrake",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/HandBrake/logs"
+                                ],
+                      "description":  "HandBrake video encoder log files from past encoding jobs"
+                  },
+                  {
+                      "id":  "app_java_cache",
+                      "name":  "Java Runtime Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/AppData/LocalLow/Sun/Java/Deployment/cache"
+                                ],
+                      "description":  "Java Web Start and applet download cache (deprecated technology; safe to remove)"
+                  },
+                  {
+                      "id":  "app_windsurf",
+                      "name":  "Windsurf IDE",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Windsurf/Cache/Cache_Data",
+                                    "${APPDATA}/Windsurf/CachedData",
+                                    "${APPDATA}/Windsurf/CachedExtensions",
+                                    "${APPDATA}/Windsurf/logs"
+                                ],
+                      "description":  "Windsurf IDE cached data, extensions, and settled logs; preserves projects, history, sessions, and settings"
+                  },
+                  {
+                      "id":  "app_hyper",
+                      "name":  "Hyper Terminal",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Hyper/Cache/Cache_Data",
+                                    "${APPDATA}/Hyper/Code Cache",
+                                    "${APPDATA}/Hyper/GPUCache"
+                                ],
+                      "description":  "Hyper terminal Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_linear",
+                      "name":  "Linear",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Linear/Cache/Cache_Data",
+                                    "${APPDATA}/Linear/Code Cache",
+                                    "${APPDATA}/Linear/GPUCache"
+                                ],
+                      "description":  "Linear project management Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_todoist",
+                      "name":  "Todoist",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Todoist/Cache/Cache_Data",
+                                    "${APPDATA}/Todoist/Code Cache",
+                                    "${APPDATA}/Todoist/GPUCache"
+                                ],
+                      "description":  "Todoist Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_loom",
+                      "name":  "Loom",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Loom/Cache/Cache_Data",
+                                    "${APPDATA}/Loom/Code Cache",
+                                    "${APPDATA}/Loom/GPUCache"
+                                ],
+                      "description":  "Loom screen recorder Electron app cache and GPU cache"
+                  },
+                  {
+                      "id":  "app_scoop",
+                      "name":  "Scoop Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/scoop/cache"
+                                ],
+                      "description":  "Scoop package manager downloaded installer cache (re-downloaded on demand)"
+                  },
+                  {
+                      "id":  "app_aws_cli",
+                      "name":  "AWS CLI Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.aws/cli/cache"
+                                ],
+                      "description":  "AWS CLI cached API responses and temporary credentials (re-fetched automatically)"
+                  },
+                  {
+                      "id":  "app_gcloud",
+                      "name":  "Google Cloud CLI Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/gcloud/logs",
+                                    "${APPDATA}/gcloud/cache"
+                                ],
+                      "description":  "Google Cloud CLI log files and cached API data"
+                  },
+                  {
+                      "id":  "app_google_drive",
+                      "name":  "Google Drive",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/DriveFS/Logs",
+                                    "${LOCALAPPDATA}/Google/DriveFS/cef_cache/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Google/DriveFS/cef_cache/Code Cache",
+                                    "${LOCALAPPDATA}/Google/DriveFS/cef_cache/component_crx_cache",
+                                    "${LOCALAPPDATA}/Google/DriveFS/cef_cache/Shared Dictionary/cache"
+                                ],
+                      "description":  "Rotated Google Drive logs and embedded Chromium caches; preserves sync state and offline files"
+                  },
+                  {
+                      "id":  "app_kudu",
+                      "name":  "Kudu",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/kudu/Cache/Cache_Data",
+                                    "${APPDATA}/kudu/Code Cache",
+                                    "${APPDATA}/kudu/GPUCache",
+                                    "${APPDATA}/kudu/logs"
+                                ],
+                      "description":  "Kudu\u0027s own web, compiled code, GPU, and log caches; active files remain protected by recency and lock checks"
+                  },
+                  {
+                      "id":  "app_spotify_store_browser",
+                      "name":  "Spotify Store Browser Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Browser"
+                                ],
+                      "description":  "Store Spotify browser and partition caches only; preserves account state, downloads, sessions, IndexedDB, and offline data"
+                  },
+                  {
+                      "id":  "app_spotify_store_shared",
+                      "name":  "Spotify Store Shared Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/DawnCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/component_crx_cache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/GrShaderCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/ShaderCache",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/DashboardWidget/logs",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/DashboardWidget/Crashpad/reports",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Launcher/Logs",
+                                    "${LOCALAPPDATA}/Packages/SpotifyAB.SpotifyMusic_zpdnekdrzrea0/LocalCache/Spotify/Launcher/Crashpad/reports"
+                                ],
+                      "description":  "Store Spotify profile, shader, component, widget, launcher, and crash-report caches; preserves the Data and offline-storage trees"
+                  },
+                  {
+                      "id":  "app_nvidia_app",
+                      "name":  "NVIDIA App",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/Code Cache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/GPUCache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/component_crx_cache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/GrShaderCache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NVIDIA app/CefCache/ShaderCache",
+                                    "${PROGRAMDATA}/NVIDIA Corporation/NVIDIA app/Logs"
+                                ],
+                      "description":  "NVIDIA App embedded-browser caches and settled logs; preserves account, assets, settings, and driver state"
+                  },
+                  {
+                      "id":  "app_nvidia_driver_downloads",
+                      "name":  "NVIDIA Driver Downloads",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${PROGRAMDATA}/NVIDIA Corporation/Downloader"
+                                ],
+                      "description":  "Driver installer packages the NVIDIA app and GeForce Experience downloaded and kept after installing; only needed to reinstall that exact driver version. Downloads from the last two weeks are kept"
+                  },
+                  {
+                      "id":  "app_amd_installer_files",
+                      "name":  "AMD Installer Files",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${SYSTEMDRIVE}/AMD"
+                                ],
+                      "description":  "Setup files AMD Software: Adrenalin and chipset installers extract to the AMD folder on the system drive and never use again once installed; installed drivers live elsewhere. Extractions from the last two weeks are kept"
+                  },
+                  {
+                      "id":  "app_cursor_partitions",
+                      "name":  "Cursor IDE Partitions",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Cursor/Partitions"
+                                ],
+                      "description":  "Cursor browser-partition web, compiled code, GPU, and shader caches; preserves sessions and persistent web data"
+                  },
+                  {
+                      "id":  "app_jetbrains_logs",
+                      "name":  "JetBrains IDE Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/JetBrains"
+                                ],
+                      "description":  "Settled JetBrains IDE logs and diagnostic output older than one week"
+                  },
+                  {
+                      "id":  "app_ea_desktop_logs",
+                      "name":  "EA Desktop Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${PROGRAMDATA}/EA Desktop/Logs"
+                                ],
+                      "description":  "Settled EA background-service, installer, and desktop logs; preserves launcher authentication and offline data"
+                  },
+                  {
+                      "id":  "app_edge_update_logs",
+                      "name":  "Microsoft Edge Update Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${PROGRAMDATA}/Microsoft/EdgeUpdate/Log"
+                                ],
+                      "description":  "Settled Microsoft Edge updater logs; active logs modified in the last day are preserved"
+                  },
+                  {
+                      "id":  "app_firefox_crash_history",
+                      "name":  "Firefox Crash History",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Mozilla/Firefox/Crash Reports/submitted",
+                                    "${APPDATA}/Mozilla/Firefox/Crash Reports/events",
+                                    "${APPDATA}/Mozilla/Firefox/Crash Reports/glean"
+                                ],
+                      "description":  "Submitted Firefox crash reports and telemetry events older than one week; preserves crash-reporter settings"
+                  },
+                  {
+                      "id":  "app_firefox_pending_crashes",
+                      "name":  "Old Firefox Pending Crashes",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Mozilla/Firefox/Crash Reports/pending"
+                                ],
+                      "description":  "Unsubmitted Firefox crash reports older than 30 days; recent pending reports and settings are preserved"
+                  },
+                  {
+                      "id":  "app_chocolatey_logs",
+                      "name":  "Chocolatey Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${PROGRAMDATA}/chocolatey/logs"
+                                ],
+                      "description":  "Chocolatey package-manager logs older than one week; installed packages, backups, configuration, and binaries are preserved"
+                  },
+                  {
+                      "id":  "app_bramblewatch",
+                      "name":  "Bramblewatch",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Bramblewatch/Cache/Cache_Data",
+                                    "${APPDATA}/Bramblewatch/Code Cache",
+                                    "${APPDATA}/Bramblewatch/GPUCache",
+                                    "${APPDATA}/Bramblewatch/DawnGraphiteCache",
+                                    "${APPDATA}/Bramblewatch/DawnWebGPUCache",
+                                    "${APPDATA}/Bramblewatch/Shared Dictionary/cache",
+                                    "${APPDATA}/Bramblewatch/logs"
+                                ],
+                      "description":  "Bramblewatch Electron web, compiled code, GPU, shader, dictionary, and settled log caches"
+                  },
+                  {
+                      "id":  "app_hearthglen",
+                      "name":  "Hearthglen",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/hearthglen/Cache/Cache_Data",
+                                    "${APPDATA}/hearthglen/Code Cache",
+                                    "${APPDATA}/hearthglen/GPUCache",
+                                    "${APPDATA}/hearthglen/DawnGraphiteCache",
+                                    "${APPDATA}/hearthglen/DawnWebGPUCache",
+                                    "${APPDATA}/hearthglen/Shared Dictionary/cache"
+                                ],
+                      "description":  "Hearthglen Electron web, compiled code, GPU, shader, and dictionary caches"
+                  },
+                  {
+                      "id":  "app_t3_code",
+                      "name":  "T3 Code",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/t3code/Cache/Cache_Data",
+                                    "${APPDATA}/t3code/Shared Dictionary/cache",
+                                    "${APPDATA}/t3code-v2/Cache/Cache_Data",
+                                    "${APPDATA}/t3code-v2/Shared Dictionary/cache"
+                                ],
+                      "description":  "T3 Code Chromium web and dictionary caches older than one day, including v2 profiles; preserves workspaces and sessions"
+                  },
+                  {
+                      "id":  "app_t3_code_partitions",
+                      "name":  "T3 Code Partitions",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/t3code/Partitions",
+                                    "${APPDATA}/t3code-v2/Partitions"
+                                ],
+                      "description":  "T3 Code preview-partition HTTP caches older than one day, including v2 profiles; preserves partition sessions, storage, and workspace data"
+                  },
+                  {
+                      "id":  "app_t3_code_partitions_performance_cache",
+                      "name":  "T3 Code Partition Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/t3code/Partitions",
+                                    "${APPDATA}/t3code-v2/Partitions"
+                                ],
+                      "description":  "Optional compiled-code and shader resets for T3 Code preview partitions, including v2 profiles; preserves partition storage and sessions"
+                  },
+                  {
+                      "id":  "app_t3_code_performance_cache",
+                      "name":  "T3 Code Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/t3code/Code Cache",
+                                    "${APPDATA}/t3code/GPUCache",
+                                    "${APPDATA}/t3code/DawnGraphiteCache",
+                                    "${APPDATA}/t3code/DawnWebGPUCache",
+                                    "${APPDATA}/t3code-v2/Code Cache",
+                                    "${APPDATA}/t3code-v2/GPUCache",
+                                    "${APPDATA}/t3code-v2/DawnGraphiteCache",
+                                    "${APPDATA}/t3code-v2/DawnWebGPUCache"
+                                ],
+                      "description":  "Optional T3 Code compiled-code and GPU shader cache reset, including v2 profiles; next launch may be slower"
+                  },
+                  {
+                      "id":  "app_spark_desktop_performance_cache",
+                      "name":  "Spark Desktop Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Spark Desktop/Code Cache",
+                                    "${LOCALAPPDATA}/Spark Desktop/GPUCache",
+                                    "${LOCALAPPDATA}/Spark Desktop/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Spark Desktop/DawnWebGPUCache"
+                                ],
+                      "description":  "Optional compiled-code and GPU shader cache reset; rebuilt on next launch, which may be slower. Preserves application data"
+                  },
+                  {
+                      "id":  "app_pinokio",
+                      "name":  "Pinokio",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Pinokio/Cache/Cache_Data"
+                                ],
+                      "description":  "Pinokio Chromium HTTP cache older than one day; preserves settings, sessions, databases, and user content"
+                  },
+                  {
+                      "id":  "app_pinokio_performance_cache",
+                      "name":  "Pinokio Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Pinokio/Code Cache",
+                                    "${APPDATA}/Pinokio/GPUCache",
+                                    "${APPDATA}/Pinokio/DawnGraphiteCache",
+                                    "${APPDATA}/Pinokio/DawnWebGPUCache"
+                                ],
+                      "description":  "Optional compiled-code and GPU shader cache reset; rebuilt on next launch, which may be slower. Preserves application data"
+                  },
+                  {
+                      "id":  "app_granola",
+                      "name":  "Granola",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Granola/Cache/Cache_Data"
+                                ],
+                      "description":  "Granola Chromium HTTP cache older than one day; preserves settings, sessions, databases, and user content"
+                  },
+                  {
+                      "id":  "app_granola_performance_cache",
+                      "name":  "Granola Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Granola/Code Cache",
+                                    "${APPDATA}/Granola/GPUCache",
+                                    "${APPDATA}/Granola/DawnGraphiteCache",
+                                    "${APPDATA}/Granola/DawnWebGPUCache"
+                                ],
+                      "description":  "Optional compiled-code and GPU shader cache reset; rebuilt on next launch, which may be slower. Preserves application data"
+                  },
+                  {
+                      "id":  "app_wsl_cleaner",
+                      "name":  "WSL Cleaner",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/wsl-cleaner/Cache/Cache_Data"
+                                ],
+                      "description":  "WSL Cleaner Chromium HTTP cache older than one day; preserves settings, sessions, databases, and user content"
+                  },
+                  {
+                      "id":  "app_wsl_cleaner_performance_cache",
+                      "name":  "WSL Cleaner Performance Caches",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/wsl-cleaner/Code Cache",
+                                    "${APPDATA}/wsl-cleaner/GPUCache",
+                                    "${APPDATA}/wsl-cleaner/DawnGraphiteCache",
+                                    "${APPDATA}/wsl-cleaner/DawnWebGPUCache"
+                                ],
+                      "description":  "Optional compiled-code and GPU shader cache reset; rebuilt on next launch, which may be slower. Preserves application data"
+                  },
+                  {
+                      "id":  "app_t3_code_logs",
+                      "name":  "T3 Code Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.t3/userdata/logs"
+                                ],
+                      "description":  "T3 Code diagnostic logs older than one week; attachments, secrets, and runtime state are never scanned"
+                  },
+                  {
+                      "id":  "app_buzz_node_cache",
+                      "name":  "Buzz Node Tools Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Buzz/node-tools/cache"
+                                ],
+                      "description":  "Buzz\u0027s npm download and metadata cache; installed node tools and modules are preserved"
+                  },
+                  {
+                      "id":  "app_upscayl",
+                      "name":  "Upscayl",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Upscayl/Cache/Cache_Data",
+                                    "${APPDATA}/Upscayl/Code Cache",
+                                    "${APPDATA}/Upscayl/GPUCache",
+                                    "${APPDATA}/Upscayl/DawnCache",
+                                    "${APPDATA}/Upscayl/logs"
+                                ],
+                      "description":  "Upscayl Electron web, compiled code, GPU, shader, and settled log caches; image databases are preserved"
+                  },
+                  {
+                      "id":  "app_todesktop_builder",
+                      "name":  "ToDesktop Builder",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/ToDesktop Builder/Cache/Cache_Data",
+                                    "${APPDATA}/ToDesktop Builder/Code Cache",
+                                    "${APPDATA}/ToDesktop Builder/GPUCache",
+                                    "${APPDATA}/ToDesktop Builder/DawnGraphiteCache",
+                                    "${APPDATA}/ToDesktop Builder/DawnWebGPUCache",
+                                    "${APPDATA}/ToDesktop Builder/Shared Dictionary/cache",
+                                    "${APPDATA}/ToDesktop Builder/logs"
+                                ],
+                      "description":  "ToDesktop Builder Electron caches and settled logs; app projects, binaries, sessions, and storage are preserved"
+                  },
+                  {
+                      "id":  "app_git_project_updater",
+                      "name":  "Git Project Updater",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/git-project-updater/Cache/Cache_Data",
+                                    "${APPDATA}/git-project-updater/Code Cache",
+                                    "${APPDATA}/git-project-updater/GPUCache",
+                                    "${APPDATA}/git-project-updater/DawnGraphiteCache",
+                                    "${APPDATA}/git-project-updater/DawnWebGPUCache",
+                                    "${APPDATA}/git-project-updater/Shared Dictionary/cache",
+                                    "${APPDATA}/git-project-updater/logs"
+                                ],
+                      "description":  "Git Project Updater Electron caches and settled logs; repository and session data are preserved"
+                  },
+                  {
+                      "id":  "app_polyscope",
+                      "name":  "Polyscope",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Polyscope/Cache/Cache_Data",
+                                    "${APPDATA}/Polyscope/Code Cache",
+                                    "${APPDATA}/Polyscope/GPUCache",
+                                    "${APPDATA}/Polyscope/DawnGraphiteCache",
+                                    "${APPDATA}/Polyscope/DawnWebGPUCache",
+                                    "${APPDATA}/Polyscope/Shared Dictionary/cache",
+                                    "${APPDATA}/Polyscope/logs"
+                                ],
+                      "description":  "Polyscope Electron caches and settled logs; local storage, network state, and sessions are preserved"
+                  },
+                  {
+                      "id":  "app_shure_plus_motiv",
+                      "name":  "ShurePlus MOTIV",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/ShurePlus MOTIV/Cache/Cache_Data",
+                                    "${APPDATA}/ShurePlus MOTIV/Code Cache",
+                                    "${APPDATA}/ShurePlus MOTIV/GPUCache",
+                                    "${APPDATA}/ShurePlus MOTIV/logs"
+                                ],
+                      "description":  "ShurePlus MOTIV Electron caches and settled logs; firmware, device settings, and recorded content are preserved"
+                  },
+                  {
+                      "id":  "app_termius_beta",
+                      "name":  "Termius Beta",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Termius Beta/Cache/Cache_Data",
+                                    "${APPDATA}/Termius Beta/Code Cache",
+                                    "${APPDATA}/Termius Beta/GPUCache",
+                                    "${APPDATA}/Termius Beta/DawnCache",
+                                    "${APPDATA}/Termius Beta/Crashpad/reports"
+                                ],
+                      "description":  "Termius Beta Electron and old crash-report caches; credentials, databases, sessions, and storage are preserved"
+                  },
+                  {
+                      "id":  "app_zed",
+                      "name":  "Zed Editor",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Zed/node/cache",
+                                    "${LOCALAPPDATA}/Zed/logs"
+                                ],
+                      "description":  "Zed\u0027s downloaded Node package cache and logs; regenerated on demand"
+                  },
+                  {
+                      "id":  "app_vscode_insiders",
+                      "name":  "VS Code Insiders",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Code - Insiders/Cache/Cache_Data",
+                                    "${APPDATA}/Code - Insiders/Code Cache",
+                                    "${APPDATA}/Code - Insiders/GPUCache",
+                                    "${APPDATA}/Code - Insiders/CachedData",
+                                    "${APPDATA}/Code - Insiders/CachedExtensionVSIXs",
+                                    "${APPDATA}/Code - Insiders/logs"
+                                ],
+                      "description":  "VS Code Insiders cached web content, compiled code cache, GPU cache, downloaded extension packages, and logs; preserves settings, extensions, and workspace state"
+                  },
+                  {
+                      "id":  "app_vscodium",
+                      "name":  "VSCodium",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/VSCodium/Cache/Cache_Data",
+                                    "${APPDATA}/VSCodium/Code Cache",
+                                    "${APPDATA}/VSCodium/GPUCache",
+                                    "${APPDATA}/VSCodium/CachedData",
+                                    "${APPDATA}/VSCodium/CachedExtensionVSIXs",
+                                    "${APPDATA}/VSCodium/logs"
+                                ],
+                      "description":  "VSCodium cached web content, compiled code cache, GPU cache, downloaded extension packages, and logs; preserves settings, extensions, and workspace state"
+                  },
+                  {
+                      "id":  "app_discord_ptb",
+                      "name":  "Discord PTB",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/discordptb/Cache/Cache_Data",
+                                    "${APPDATA}/discordptb/Code Cache",
+                                    "${APPDATA}/discordptb/GPUCache"
+                                ],
+                      "description":  "Discord PTB Electron app cache, compiled code cache, and GPU cache"
+                  },
+                  {
+                      "id":  "app_discord_canary",
+                      "name":  "Discord Canary",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/discordcanary/Cache/Cache_Data",
+                                    "${APPDATA}/discordcanary/Code Cache",
+                                    "${APPDATA}/discordcanary/GPUCache"
+                                ],
+                      "description":  "Discord Canary Electron app cache, compiled code cache, and GPU cache"
+                  },
+                  {
+                      "id":  "app_typescript_typings",
+                      "name":  "TypeScript Typings Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/TypeScript"
+                                ],
+                      "description":  "Type definitions the TypeScript language server downloads for JavaScript projects (automatic type acquisition); re-downloaded on demand"
+                  },
+                  {
+                      "id":  "app_vscode_cpptools",
+                      "name":  "VS Code C/C++ IntelliSense Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/vscode-cpptools/ipch"
+                                ],
+                      "description":  "Precompiled header cache from the Microsoft C/C++ extension; rebuilt automatically when files are reopened"
+                  },
+                  {
+                      "id":  "app_go_build",
+                      "name":  "Go Build Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/go-build"
+                                ],
+                      "description":  "Go compiler build cache (go clean -cache clears this); rebuilt on the next build"
+                  },
+                  {
+                      "id":  "app_poetry",
+                      "name":  "Poetry Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/pypoetry/Cache/cache",
+                                    "${LOCALAPPDATA}/pypoetry/Cache/artifacts"
+                                ],
+                      "description":  "Poetry package metadata and downloaded distribution cache; the virtualenvs folder beside them is left alone"
+                  },
+                  {
+                      "id":  "app_winget_logs",
+                      "name":  "Windows Package Manager Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/Microsoft.DesktopAppInstaller_8wekyb3d8bbwe/LocalState/DiagOutputDir"
+                                ],
+                      "description":  "winget and App Installer diagnostic logs older than seven days"
+                  },
+                  {
+                      "id":  "app_onedrive_logs",
+                      "name":  "OneDrive Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/OneDrive/logs",
+                                    "${LOCALAPPDATA}/Microsoft/OneDrive/setup/logs"
+                                ],
+                      "description":  "OneDrive sync client and setup logs older than seven days; synced files and settings are untouched"
+                  },
+                  {
+                      "id":  "app_unreal_ddc",
+                      "name":  "Unreal Engine Derived Data Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/UnrealEngine/Common/DerivedDataCache"
+                                ],
+                      "description":  "Shared Unreal Engine derived data (compiled shaders and cooked assets); rebuilt when projects are next opened, which can take a while"
+                  },
+                  {
+                      "id":  "app_antigravity",
+                      "name":  "Google Antigravity",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Antigravity/Cache/Cache_Data",
+                                    "${APPDATA}/Antigravity/Code Cache",
+                                    "${APPDATA}/Antigravity/GPUCache",
+                                    "${APPDATA}/Antigravity/CachedData",
+                                    "${APPDATA}/Antigravity/CachedExtensionVSIXs",
+                                    "${APPDATA}/Antigravity/logs"
+                                ],
+                      "description":  "Google Antigravity IDE web, compiled code, GPU, extension, and log caches; preserves projects, history, sessions, and settings"
+                  },
+                  {
+                      "id":  "app_huggingface",
+                      "name":  "Hugging Face Xet Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.cache/huggingface/xet"
+                                ],
+                      "description":  "Optional reset of Xet transfer caches older than seven days; preserves Hub models, datasets, and credentials. Future transfers may be slower."
+                  },
+                  {
+                      "id":  "app_lm_studio",
+                      "name":  "LM Studio",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/LM-Studio/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/LM-Studio/Code Cache",
+                                    "${LOCALAPPDATA}/LM-Studio/GPUCache",
+                                    "${LOCALAPPDATA}/LM-Studio/logs",
+                                    "${HOME}/.cache/lm-studio/server-logs",
+                                    "${HOME}/.lmstudio/server-logs"
+                                ],
+                      "description":  "LM Studio application cache, GPU cache, and diagnostic logs; preserves downloaded models, chat history, and configuration"
+                  },
+                  {
+                      "id":  "app_ollama_logs",
+                      "name":  "Ollama Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Ollama"
+                                ],
+                      "description":  "Known Ollama server, app, upgrade, and rotated server logs older than one day; preserves models, manifests, keys, and unrelated files"
+                  },
+                  {
+                      "id":  "app_insomnia",
+                      "name":  "Insomnia",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Insomnia/Cache/Cache_Data",
+                                    "${APPDATA}/Insomnia/Code Cache",
+                                    "${APPDATA}/Insomnia/GPUCache",
+                                    "${APPDATA}/Insomnia/logs"
+                                ],
+                      "description":  "Insomnia REST client web, compiled code, GPU cache, and diagnostic logs; preserves response history, collections, environments, and secrets"
+                  },
+                  {
+                      "id":  "app_capcut",
+                      "name":  "CapCut Desktop",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/CapCut/User Data/Log"
+                                ],
+                      "description":  "CapCut Desktop diagnostic logs older than one day; preserves caches, proxies, effect assets, project drafts, exports, and user settings"
+                  },
+                  {
+                      "id":  "app_davinci_resolve",
+                      "name":  "DaVinci Resolve",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Blackmagic Design/DaVinci Resolve/Support/logs",
+                                    "${APPDATA}/Blackmagic Design/DaVinci Resolve/Support/CrashDumps"
+                                ],
+                      "description":  "DaVinci Resolve crash dumps and diagnostic logs; preserves project libraries, databases, timelines, and media"
+                  },
+                  {
+                      "id":  "app_adobe_cameraraw",
+                      "name":  "Adobe Camera Raw Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Adobe/CameraRaw/Cache",
+                                    "${LOCALAPPDATA}/Adobe/CameraRaw/Cache2"
+                                ],
+                      "description":  "Adobe Camera Raw decoded image cache used by Photoshop, Lightroom, and Bridge; optional cache reset rebuilt on demand when raw photos are reopened"
+                  },
+                  {
+                      "id":  "app_adobe_logs",
+                      "name":  "Adobe Application Logs",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${APPDATA}/Adobe/CRLogs",
+                                    "${APPDATA}/Adobe/Logs",
+                                    "${APPDATA}/Adobe/After Effects/Logs"
+                                ],
+                      "description":  "Adobe Creative Cloud, Photoshop, Illustrator, and After Effects diagnostic logs and crash reports older than one week; preserves project files, preferences, and presets"
+                  },
+                  {
+                      "id":  "app_pnpm",
+                      "name":  "pnpm Store \u0026 Cache",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/pnpm/store",
+                                    "${LOCALAPPDATA}/pnpm-cache",
+                                    "${LOCALAPPDATA}/pnpm-store",
+                                    "${HOME}/.pnpm-store"
+                                ],
+                      "description":  "pnpm content-addressable store and metadata cache; packages are re-fetched or relinked on demand. Installed node_modules are not touched"
+                  },
+                  {
+                      "id":  "app_pre_commit_gc",
+                      "name":  "pre-commit Hook Environments",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${HOME}/.cache/pre-commit"
+                                ],
+                      "description":  "Cached pre-commit hook environments; recreated automatically the next time hooks run"
+                  },
+                  {
+                      "id":  "app_godot_previews",
+                      "name":  "Godot Editor Previews",
+                      "category":  "apps",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Godot",
+                                    "${TEMP}/Godot"
+                                ],
+                      "description":  "Godot editor cache and preview data; rebuilt automatically on demand. Project files and editor settings are stored elsewhere"
+                  },
+                  {
+                      "id":  "browser_chrome",
+                      "name":  "Browser Cache: chrome",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Google/Chrome/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_chromeBeta",
+                      "name":  "Browser Cache: chromeBeta",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Beta/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_chromeDev",
+                      "name":  "Browser Cache: chromeDev",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Google/Chrome Dev/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_chromeCanary",
+                      "name":  "Browser Cache: chromeCanary",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Google/Chrome SxS/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_edge",
+                      "name":  "Browser Cache: edge",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Microsoft/Edge/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_brave",
+                      "name":  "Browser Cache: brave",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/BraveSoftware/Brave-Browser/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_opera",
+                      "name":  "Browser Cache: opera",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/Cache/Cache_Data",
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/Code Cache",
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/GPUCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/Shared Dictionary/cache",
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/DawnWebGPUCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/Default/DawnGraphiteCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/component_crx_cache",
+                                    "${APPDATA}/Opera Software/Opera Stable/extensions_crx_cache",
+                                    "${APPDATA}/Opera Software/Opera Stable/GrShaderCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/ShaderCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/GraphiteDawnCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/GPUPersistentCache",
+                                    "${APPDATA}/Opera Software/Opera Stable/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_operaGX",
+                      "name":  "Browser Cache: operaGX",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/Cache/Cache_Data",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/Code Cache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/GPUCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/Shared Dictionary/cache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/DawnWebGPUCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/Default/DawnGraphiteCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/component_crx_cache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/extensions_crx_cache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/GrShaderCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/ShaderCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/GraphiteDawnCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/GPUPersistentCache",
+                                    "${APPDATA}/Opera Software/Opera GX Stable/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_vivaldi",
+                      "name":  "Browser Cache: vivaldi",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Vivaldi/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_arc",
+                      "name":  "Browser Cache: arc",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Arc/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Arc/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Arc/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_chromium",
+                      "name":  "Browser Cache: chromium",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Chromium/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_thorium",
+                      "name":  "Browser Cache: thorium",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Thorium/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_supermium",
+                      "name":  "Browser Cache: supermium",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Supermium/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_helium",
+                      "name":  "Browser Cache: helium",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/imput/Helium/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_cromite",
+                      "name":  "Browser Cache: cromite",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/Cromite/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_catsxp",
+                      "name":  "Browser Cache: catsxp",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/Cache/Cache_Data",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/Code Cache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/GPUCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/Shared Dictionary/cache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/DawnWebGPUCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/Default/DawnGraphiteCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/component_crx_cache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/extensions_crx_cache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/GrShaderCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/ShaderCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/GraphiteDawnCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/GPUPersistentCache",
+                                    "${LOCALAPPDATA}/ArcSoft/CatsXP/User Data/PnaclTranslationCache"
+                                ],
+                      "description":  "Chromium cache directories (history/passwords preserved)"
+                  },
+                  {
+                      "id":  "browser_firefox",
+                      "name":  "Browser Cache: firefox",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Mozilla/Firefox/Profiles/*/cache2/entries"
+                                ],
+                      "description":  "Firefox profile cache (cache2/entries); history, bookmarks, passwords and settings are not touched"
+                  },
+                  {
+                      "id":  "browser_librewolf",
+                      "name":  "Browser Cache: librewolf",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/LibreWolf/Profiles/*/cache2"
+                                ],
+                      "description":  "LibreWolf profile cache (cache2); history, bookmarks, passwords and settings are not touched"
+                  },
+                  {
+                      "id":  "browser_waterfox",
+                      "name":  "Browser Cache: waterfox",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Waterfox/Profiles/*/cache2"
+                                ],
+                      "description":  "Waterfox profile cache (cache2); history, bookmarks, passwords and settings are not touched"
+                  },
+                  {
+                      "id":  "browser_floorp",
+                      "name":  "Browser Cache: floorp",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Floorp/Profiles/*/cache2"
+                                ],
+                      "description":  "Floorp profile cache (cache2); history, bookmarks, passwords and settings are not touched"
+                  },
+                  {
+                      "id":  "browser_zen",
+                      "name":  "Browser Cache: zen",
+                      "category":  "browser",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Zen/Profiles/*/cache2"
+                                ],
+                      "description":  "Zen Browser profile cache (cache2); history, bookmarks, passwords and settings are not touched"
+                  },
+                  {
+                      "id":  "gpu_nvidia",
+                      "name":  "NVIDIA Shader Cache",
+                      "category":  "gpu-cache",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/NVIDIA/GLCache",
+                                    "${LOCALAPPDATA}/NVIDIA/DXCache",
+                                    "${LOCALAPPDATA}/NVIDIA Corporation/NV_Cache",
+                                    "${PROGRAMDATA}/NVIDIA Corporation/NV_Cache",
+                                    "${HOME}/AppData/LocalLow/NVIDIA/DXCache",
+                                    "${HOME}/AppData/LocalLow/NVIDIA/PerDriverVersion/DXCache"
+                                ],
+                      "description":  "NVIDIA compiled shader cache for OpenGL, DirectX, and Vulkan; rebuilt automatically per-game"
+                  },
+                  {
+                      "id":  "gpu_amd",
+                      "name":  "AMD Shader Cache",
+                      "category":  "gpu-cache",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/AMD/DxCache",
+                                    "${LOCALAPPDATA}/AMD/GLCache",
+                                    "${LOCALAPPDATA}/AMD/VkCache"
+                                ],
+                      "description":  "AMD compiled shader cache for DirectX, OpenGL, and Vulkan; rebuilt automatically per-game"
+                  },
+                  {
+                      "id":  "gpu_intel",
+                      "name":  "Intel Shader Cache",
+                      "category":  "gpu-cache",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Intel/ShaderCache"
+                                ],
+                      "description":  "Intel GPU compiled shader cache; rebuilt automatically as needed"
+                  },
+                  {
+                      "id":  "gpu_unity-cache",
+                      "name":  "Unity Shader Cache",
+                      "category":  "gpu-cache",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Unity/cache"
+                                ],
+                      "description":  "Unity engine compiled shader cache; rebuilt when Unity projects are opened"
+                  },
+                  {
+                      "id":  "gpu_cuda-compute-cache",
+                      "name":  "CUDA Compute Cache",
+                      "category":  "gpu-cache",
+                      "paths":  [
+                                    "${APPDATA}/NVIDIA/ComputeCache"
+                                ],
+                      "description":  "CUDA JIT-compiled kernel cache; rebuilt automatically the next time CUDA apps run"
+                  },
+                  {
+                      "id":  "game_steam",
+                      "name":  "Steam Launcher",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${PROGRAMFILES_X86}/Steam/logs",
+                                    "${PROGRAMFILES_X86}/Steam/dumps",
+                                    "${PROGRAMFILES_X86}/Steam/appcache/httpcache",
+                                    "${LOCALAPPDATA}/Steam/htmlcache/Default/Cache",
+                                    "${LOCALAPPDATA}/Steam/htmlcache/Default/Code Cache",
+                                    "${LOCALAPPDATA}/Steam/htmlcache/Default/GPUCache",
+                                    "${LOCALAPPDATA}/Steam/htmlcache/GrShaderCache",
+                                    "${LOCALAPPDATA}/Steam/htmlcache/ShaderCache"
+                                ],
+                      "description":  "Steam client logs, crash dumps, and HTTP cache"
+                  },
+                  {
+                      "id":  "game_epic",
+                      "name":  "Epic Games Launcher",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/EpicGamesLauncher/Saved/webcache",
+                                    "${LOCALAPPDATA}/EpicGamesLauncher/Saved/webcache_4430",
+                                    "${LOCALAPPDATA}/EpicGamesLauncher/Saved/Logs",
+                                    "${LOCALAPPDATA}/EpicGamesLauncher/Intermediate",
+                                    "${PROGRAMDATA}/Epic/EpicGamesLauncher/VaultCache"
+                                ],
+                      "description":  "Epic Games Launcher web cache, logs, and Vault asset cache"
+                  },
+                  {
+                      "id":  "game_epic_webcache",
+                      "name":  "Epic Games Launcher Web Cache",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/EpicGamesLauncher/Saved/webcache_4147"
+                                ],
+                      "description":  "Epic Games Launcher web cache (webcache_4147); rebuilt on demand. Close the launcher before cleaning"
+                  },
+                  {
+                      "id":  "game_ea",
+                      "name":  "EA App",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Electronic Arts/EA Desktop/Logs",
+                                    "${LOCALAPPDATA}/Electronic Arts/EA Desktop/IGOCache",
+                                    "${LOCALAPPDATA}/EADesktop/cache",
+                                    "${LOCALAPPDATA}/Origin/cache"
+                                ],
+                      "description":  "EA App and legacy Origin logs and cached data"
+                  },
+                  {
+                      "id":  "game_ubisoft",
+                      "name":  "Ubisoft Connect",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Ubisoft Game Launcher/cache",
+                                    "${LOCALAPPDATA}/Ubisoft Game Launcher/logs"
+                                ],
+                      "description":  "Ubisoft Connect downloaded web cache and client log files"
+                  },
+                  {
+                      "id":  "game_gog",
+                      "name":  "GOG Galaxy",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/GOG.com/Galaxy/webcache",
+                                    "${PROGRAMDATA}/GOG.com/Galaxy/logs",
+                                    "${PROGRAMDATA}/GOG.com/Galaxy/webcache"
+                                ],
+                      "description":  "GOG Galaxy web cache and log files"
+                  },
+                  {
+                      "id":  "game_battlenet",
+                      "name":  "Battle.net",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Battle.net/Cache",
+                                    "${LOCALAPPDATA}/Blizzard Entertainment/Battle.net/Logs",
+                                    "${APPDATA}/Battle.net/Logs"
+                                ],
+                      "description":  "Battle.net launcher web cache and log files"
+                  },
+                  {
+                      "id":  "game_riot",
+                      "name":  "Riot Games",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Riot Games/Riot Client/Logs"
+                                ],
+                      "description":  "Riot Client log files (League of Legends, Valorant, etc.)"
+                  },
+                  {
+                      "id":  "game_xbox",
+                      "name":  "Xbox App",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Packages/Microsoft.GamingApp_8wekyb3d8bbwe/LocalCache",
+                                    "${LOCALAPPDATA}/Packages/Microsoft.XboxApp_8wekyb3d8bbwe/LocalCache"
+                                ],
+                      "description":  "Xbox app local cache (UWP package cache)"
+                  },
+                  {
+                      "id":  "game_rockstar",
+                      "name":  "Rockstar Games Launcher",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Rockstar Games/Launcher/cache",
+                                    "${LOCALAPPDATA}/Rockstar Games/Launcher/logs"
+                                ],
+                      "description":  "Rockstar Games Launcher cache and log files"
+                  },
+                  {
+                      "id":  "game_itch",
+                      "name":  "itch.io",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${APPDATA}/itch/Cache/Cache_Data",
+                                    "${APPDATA}/itch/logs"
+                                ],
+                      "description":  "itch.io Electron app cache and log files"
+                  },
+                  {
+                      "id":  "game_minecraft",
+                      "name":  "Minecraft Java Edition",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${APPDATA}/.minecraft/logs",
+                                    "${APPDATA}/.minecraft/crash-reports",
+                                    "${APPDATA}/.minecraft/webcache2"
+                                ],
+                      "description":  "Minecraft logs, crash reports, and launcher web cache"
+                  },
+                  {
+                      "id":  "game_roblox",
+                      "name":  "Roblox",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Roblox/logs"
+                                ],
+                      "description":  "Roblox player logs"
+                  },
+                  {
+                      "id":  "game_valorant",
+                      "name":  "Valorant",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/VALORANT/Saved/Logs",
+                                    "${LOCALAPPDATA}/VALORANT/Saved/Crashes"
+                                ],
+                      "description":  "Valorant game logs and crash reports"
+                  },
+                  {
+                      "id":  "game_fortnite",
+                      "name":  "Fortnite",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/FortniteGame/Saved/Logs",
+                                    "${LOCALAPPDATA}/FortniteGame/Saved/Crashes"
+                                ],
+                      "description":  "Fortnite game logs and crash reports"
+                  },
+                  {
+                      "id":  "game_amazon_games",
+                      "name":  "Amazon Games",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Amazon Games/Data/Logs",
+                                    "${LOCALAPPDATA}/Amazon Games/App/CEFCache"
+                                ],
+                      "description":  "Amazon Games launcher logs and Chromium embedded framework cache"
+                  },
+                  {
+                      "id":  "game_overwolf",
+                      "name":  "Overwolf / CurseForge",
+                      "category":  "gaming",
+                      "paths":  [
+                                    "${LOCALAPPDATA}/Overwolf/Log",
+                                    "${LOCALAPPDATA}/Overwolf/BrowserCache"
+                                ],
+                      "description":  "Overwolf overlay and CurseForge mod manager logs and browser cache"
+                  }
+              ]
+}
