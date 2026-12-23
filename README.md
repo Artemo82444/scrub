@@ -26,6 +26,13 @@ cargo build --release
 
 Scrub не удаляет выбранные данные напрямую: очистка требует подтверждения, пользовательские файлы отправляются в Корзину, а операции с реестром сопровождаются резервными копиями. Запускайте программу с правами администратора только когда это действительно необходимо.
 
+## Создатели и инструменты
+
+Проект разработан Artemo82444 при участии ChatGPT и DeepSeek — для проектирования функций, проверки кода и подготовки документации. Scrub не является официальным продуктом OpenAI или DeepSeek.
+
+## Creators and tools
+
+Scrub was developed by Artemo82444 with assistance from ChatGPT and DeepSeek for feature design, code review and documentation. Scrub is not an official OpenAI or DeepSeek product.
 ## License
 
 MIT — см. [LICENSE](LICENSE).
@@ -60,6 +67,13 @@ cargo build --release
 
 Scrub does not silently delete selected data: cleanup requires confirmation, user files are moved to the Recycle Bin, and registry changes are backed up. Run as administrator only when needed.
 
+## Создатели и инструменты
+
+Проект разработан Artemo82444 при участии ChatGPT и DeepSeek — для проектирования функций, проверки кода и подготовки документации. Scrub не является официальным продуктом OpenAI или DeepSeek.
+
+## Creators and tools
+
+Scrub was developed by Artemo82444 with assistance from ChatGPT and DeepSeek for feature design, code review and documentation. Scrub is not an official OpenAI or DeepSeek product.
 ## License
 
 MIT — see [LICENSE](LICENSE).
